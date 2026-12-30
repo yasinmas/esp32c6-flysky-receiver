@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlySky ESP32-C6 Receiver - Web Flasher</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; line-height: 1.6; }
+  .warn { border: 1px solid #c60; border-radius: 8px; padding: .5rem 1rem; }
+  button { font-size: 1.1rem; padding: .6rem 1.4rem; cursor: pointer; }
+  .fa { direction: rtl; border-top: 1px solid #ccc; margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>FlySky AFHDS 2A receiver for ESP32-C6</h1>
+<p class="warn"><strong>Experimental. Do not fly with it.</strong> Flashing erases the saved binding.</p>
+<ol>
+  <li>Use Chrome or Edge on a computer.</li>
+  <li>Connect the ESP32-C6 board with a USB data cable.</li>
+  <li>Press the button, choose the serial port and select Install.</li>
+</ol>
+<esp-web-install-button manifest="manifest.json">
+  <button slot="activate">Connect and install</button>
+  <span slot="unsupported">This browser cannot flash. Use Chrome or Edge on a computer.</span>
+  <span slot="not-allowed">Open this page over HTTPS.</span>
+</esp-web-install-button>
+<p>If the board does not connect: hold <b>BOOT</b>, press and release <b>RESET</b>, release BOOT, and try again.</p>
+<p><a href="https://github.com/yasinmas/esp32c6-flysky-receiver">Wiring, binding and source code</a></p>
+<div class="fa" lang="fa">
+  <h2>راهنمای فارسی</h2>
+  <p>با کروم یا اج روی کامپیوتر: برد را با کابل دیتای USB وصل کن، دکمه‌ی بالا را بزن، پورت را انتخاب کن و Install را بزن.
+  اگر وصل نشد، BOOT را نگه دار، RESET را یک بار بزن، BOOT را رها کن و دوباره امتحان کن.
+  <strong>آزمایشی است؛ با آن پرواز نکن.</strong></p>
+</div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "FlySky ESP32-C6 Receiver",
+  "version": "1.0",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C6",
+      "parts": [{ "path": "flysky_c6_receiver.bin", "offset": 0 }]
+    }
+  ]
+}
